@@ -1,0 +1,27 @@
+{
+  "name": "watu",
+  "version": "1.0.0",
+  "description": "AI-powered CV screening tool — score candidate-job fit, identify gaps, suggest improvements",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": ["cv-screening", "ai", "hiring", "recruitment", "gemini", "hr-tech"],
+  "license": "MIT",
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@google/genai": "^0.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
